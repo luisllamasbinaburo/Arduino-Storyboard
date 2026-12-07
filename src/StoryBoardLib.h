@@ -33,6 +33,9 @@ class StoryBoard
 {
 public:
 	StoryBoard(const size_t capacity);
+	~StoryBoard();
+	StoryBoard(const StoryBoard& other);
+	StoryBoard& operator=(const StoryBoard& other);
 
 	size_t Capacity() const;
 	size_t Count() const;
