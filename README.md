@@ -2,7 +2,7 @@
 
 Queue timed callbacks and keep your Arduino loop responsive.
 
-![Storyboard — an Arduino library by Luis Llamas](docs/images/cover.svg)
+![A real library trace of queued actions and delays](docs/images/timeline.svg)
 
 [![CI](https://github.com/luisllamasbinaburo/Arduino-Storyboard/actions/workflows/ci.yml/badge.svg)](https://github.com/luisllamasbinaburo/Arduino-Storyboard/actions/workflows/ci.yml)
 
@@ -40,8 +40,6 @@ void loop() { storyBoard.Update(); }
 ```
 
 ## How scheduling works
-
-![A real library trace of queued actions and delays](docs/images/timeline.svg)
 
 Only the head of the queue is checked. Its interval begins when it reaches the head. For three one-shot tasks with 200 ms intervals, callbacks run at approximately 200, 400 and 600 ms. Late polling executes an overdue task on the next `Update()` and starts the next interval at that point; the scheduler does not burst through missed ticks.
 
