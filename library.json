@@ -1,0 +1,24 @@
+{
+  "name": "StoryBoardLib",
+  "version": "1.0.1",
+  "description": "Sequential timed callbacks.",
+  "keywords": [
+    "timing",
+    "arduino"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/luisllamasbinaburo/Arduino-Storyboard.git"
+  },
+  "authors": [
+    {
+      "name": "Luis Llamas",
+      "url": "https://www.luisllamas.es"
+    }
+  ],
+  "license": "Apache-2.0",
+  "frameworks": [
+    "arduino"
+  ],
+  "platforms": "*"
+}

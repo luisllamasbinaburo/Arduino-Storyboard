@@ -6,19 +6,44 @@ Licensed under the Apache License, Version 2.0 (the "License"); you may not use 
 
 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License
  ****************************************************/
- 
+
 #include "StoryBoardLib.h"
 
 StoryBoard::StoryBoard(const size_t capacity)
 {
-	_items = new Task[capacity];
-	_itemsEnd = _items + capacity - 1;
+	_items = new Task[capacity]();
+	_itemsEnd = capacity ? _items + capacity - 1 : _items;
 
 	_firstAccessor = _items;
 	_lastAccessor = _items;
 	_capacity = capacity;
 	_count = 0;
 	_lastMillis = 0;
+}
+
+StoryBoard::~StoryBoard() { delete[] _items; }
+
+StoryBoard::StoryBoard(const StoryBoard& other) : StoryBoard(other._capacity)
+{
+	for (size_t i = 0; i < _capacity; ++i) _items[i] = other._items[i];
+	_firstAccessor = _items + (other._firstAccessor - other._items);
+	_lastAccessor = _items + (other._lastAccessor - other._items);
+	_count = other._count;
+}
+
+StoryBoard& StoryBoard::operator=(const StoryBoard& other)
+{
+	if (this == &other) return *this;
+	Task* items = new Task[other._capacity];
+	for (size_t i = 0; i < other._capacity; ++i) items[i] = other._items[i];
+	delete[] _items;
+	_items = items;
+	_capacity = other._capacity;
+	_itemsEnd = _capacity ? _items + _capacity - 1 : _items;
+	_firstAccessor = _items + (other._firstAccessor - other._items);
+	_lastAccessor = _items + (other._lastAccessor - other._items);
+	_count = other._count;
+	return *this;
 }
 
 size_t StoryBoard::Capacity() const
@@ -96,10 +121,10 @@ void StoryBoard::Update()
 	if (_count == 0) return;
 
 	_currentMillis = millis();
-	
+
 	if (IsEmpty()) return;
 
-	if ( static_cast<unsigned long>(_currentMillis) - _firstAccessor->trigger <= 0)
+	if (_currentMillis - _firstAccessor->trigger >= _firstAccessor->time)
 		processTask(_firstAccessor);
 }
 
@@ -116,10 +141,9 @@ void StoryBoard::addTask(int time, Action action, Action alternateAction, unsign
 	_lastAccessor->alternateAction = alternateAction;
 	_lastAccessor->repetitions = repetitions;
 	_lastAccessor->callback = callback;
-	_lastAccessor->time = time;
-
-	_lastMillis = time + _lastMillis;
-	_lastAccessor->trigger = _lastMillis;
+	_lastAccessor->time = time < 0 ? 0UL : static_cast<unsigned long>(time);
+	// Each delay starts when its task reaches the head of the queue.
+	_lastAccessor->trigger = millis();
 }
 
 void StoryBoard::removeTask()
@@ -128,28 +152,28 @@ void StoryBoard::removeTask()
 		incAccessor(&_firstAccessor);
 
 	decCounter();
+	if (_count) _firstAccessor->trigger = millis();
 }
 
 void StoryBoard::processTask(Task* task)
 {
-	if (task->action != nullptr)  task->action();
+    // Callbacks may enqueue tasks into the slot being consumed.
+    const Task current = *task;
+    removeTask();
+    if (current.action != nullptr) current.action();
 
-	removeTask();
-	
-    if (task->repetitions == 0)
-		if(task->alternateAction == nullptr)
- 			AddRepetitive(task->time, task->action, 0, task->callback);
-		else
-			AddAlternant(task->time, task->alternateAction, task->action, 0, task->callback);
-
-	if (task->repetitions > 1)
-		if (task->alternateAction == nullptr)
-			AddRepetitive(task->time, task->action, task->repetitions - 1, task->callback);
-		else
-			AddAlternant(task->time, task->alternateAction, task->action, task->repetitions - 1, task->callback);
-
-	if(task->repetitions <= 1 && task->callback != nullptr) task->callback();
-		
+    if (current.repetitions == 0 || current.repetitions > 1)
+    {
+        const unsigned int remaining = current.repetitions == 0 ? 0 : current.repetitions - 1;
+        if (current.alternateAction == nullptr)
+            AddRepetitive(current.time, current.action, remaining, current.callback);
+        else
+            AddAlternant(current.time, current.alternateAction, current.action, remaining, current.callback);
+    }
+    else if (current.callback != nullptr)
+    {
+        current.callback();
+    }
 }
 
 bool StoryBoard::IsFull() const
@@ -165,14 +189,14 @@ bool StoryBoard::IsEmpty() const
 inline void StoryBoard::incAccessor(Task** accessor)
 {
 	++(*accessor);
-	if ((*accessor) > _itemsEnd) 
+	if ((*accessor) > _itemsEnd)
 		(*accessor) = _items;
 }
 
 inline void StoryBoard::decAccessor(Task** accessor)
 {
 	--*accessor;
-	if (*accessor < _items) 
+	if (*accessor < _items)
 		*accessor = _itemsEnd;
 }
 
