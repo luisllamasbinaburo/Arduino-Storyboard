@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="title desc">
+<title id="title">StoryBoard</title>
+<desc id="desc">Give every action its moment. An Arduino library by Luis Llamas.</desc>
+<rect x="0" y="0" width="1280" height="480" rx="0" fill="#f5f3ed" />
+<rect x="0" y="0" width="10" height="480" rx="0" fill="#355e46" />
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="64" y="57" font-size="13" fill="#69736c" letter-spacing="2">LUIS LLAMAS  /  ARDUINO LIBRARIES</text>
+<circle cx="704" cy="80" r="1" fill="#dedfd5" />
+<circle cx="704" cy="112" r="1" fill="#dedfd5" />
+<circle cx="704" cy="144" r="1" fill="#dedfd5" />
+<circle cx="704" cy="176" r="1" fill="#dedfd5" />
+<circle cx="704" cy="208" r="1" fill="#dedfd5" />
+<circle cx="704" cy="240" r="1" fill="#dedfd5" />
+<circle cx="704" cy="272" r="1" fill="#dedfd5" />
+<circle cx="704" cy="304" r="1" fill="#dedfd5" />
+<circle cx="704" cy="336" r="1" fill="#dedfd5" />
+<circle cx="704" cy="368" r="1" fill="#dedfd5" />
+<circle cx="736" cy="80" r="1" fill="#dedfd5" />
+<circle cx="736" cy="112" r="1" fill="#dedfd5" />
+<circle cx="736" cy="144" r="1" fill="#dedfd5" />
+<circle cx="736" cy="176" r="1" fill="#dedfd5" />
+<circle cx="736" cy="208" r="1" fill="#dedfd5" />
+<circle cx="736" cy="240" r="1" fill="#dedfd5" />
+<circle cx="736" cy="272" r="1" fill="#dedfd5" />
+<circle cx="736" cy="304" r="1" fill="#dedfd5" />
+<circle cx="736" cy="336" r="1" fill="#dedfd5" />
+<circle cx="736" cy="368" r="1" fill="#dedfd5" />
+<circle cx="768" cy="80" r="1" fill="#dedfd5" />
+<circle cx="768" cy="112" r="1" fill="#dedfd5" />
+<circle cx="768" cy="144" r="1" fill="#dedfd5" />
+<circle cx="768" cy="176" r="1" fill="#dedfd5" />
+<circle cx="768" cy="208" r="1" fill="#dedfd5" />
+<circle cx="768" cy="240" r="1" fill="#dedfd5" />
+<circle cx="768" cy="272" r="1" fill="#dedfd5" />
+<circle cx="768" cy="304" r="1" fill="#dedfd5" />
+<circle cx="768" cy="336" r="1" fill="#dedfd5" />
+<circle cx="768" cy="368" r="1" fill="#dedfd5" />
+<circle cx="800" cy="80" r="1" fill="#dedfd5" />
+<circle cx="800" cy="112" r="1" fill="#dedfd5" />
+<circle cx="800" cy="144" r="1" fill="#dedfd5" />
+<circle cx="800" cy="176" r="1" fill="#dedfd5" />
+<circle cx="800" cy="208" r="1" fill="#dedfd5" />
+<circle cx="800" cy="240" r="1" fill="#dedfd5" />
+<circle cx="800" cy="272" r="1" fill="#dedfd5" />
+<circle cx="800" cy="304" r="1" fill="#dedfd5" />
+<circle cx="800" cy="336" r="1" fill="#dedfd5" />
+<circle cx="800" cy="368" r="1" fill="#dedfd5" />
+<circle cx="832" cy="80" r="1" fill="#dedfd5" />
+<circle cx="832" cy="112" r="1" fill="#dedfd5" />
+<circle cx="832" cy="144" r="1" fill="#dedfd5" />
+<circle cx="832" cy="176" r="1" fill="#dedfd5" />
+<circle cx="832" cy="208" r="1" fill="#dedfd5" />
+<circle cx="832" cy="240" r="1" fill="#dedfd5" />
+<circle cx="832" cy="272" r="1" fill="#dedfd5" />
+<circle cx="832" cy="304" r="1" fill="#dedfd5" />
+<circle cx="832" cy="336" r="1" fill="#dedfd5" />
+<circle cx="832" cy="368" r="1" fill="#dedfd5" />
+<circle cx="864" cy="80" r="1" fill="#dedfd5" />
+<circle cx="864" cy="112" r="1" fill="#dedfd5" />
+<circle cx="864" cy="144" r="1" fill="#dedfd5" />
+<circle cx="864" cy="176" r="1" fill="#dedfd5" />
+<circle cx="864" cy="208" r="1" fill="#dedfd5" />
+<circle cx="864" cy="240" r="1" fill="#dedfd5" />
+<circle cx="864" cy="272" r="1" fill="#dedfd5" />
+<circle cx="864" cy="304" r="1" fill="#dedfd5" />
+<circle cx="864" cy="336" r="1" fill="#dedfd5" />
+<circle cx="864" cy="368" r="1" fill="#dedfd5" />
+<circle cx="896" cy="80" r="1" fill="#dedfd5" />
+<circle cx="896" cy="112" r="1" fill="#dedfd5" />
+<circle cx="896" cy="144" r="1" fill="#dedfd5" />
+<circle cx="896" cy="176" r="1" fill="#dedfd5" />
+<circle cx="896" cy="208" r="1" fill="#dedfd5" />
+<circle cx="896" cy="240" r="1" fill="#dedfd5" />
+<circle cx="896" cy="272" r="1" fill="#dedfd5" />
+<circle cx="896" cy="304" r="1" fill="#dedfd5" />
+<circle cx="896" cy="336" r="1" fill="#dedfd5" />
+<circle cx="896" cy="368" r="1" fill="#dedfd5" />
+<circle cx="928" cy="80" r="1" fill="#dedfd5" />
+<circle cx="928" cy="112" r="1" fill="#dedfd5" />
+<circle cx="928" cy="144" r="1" fill="#dedfd5" />
+<circle cx="928" cy="176" r="1" fill="#dedfd5" />
+<circle cx="928" cy="208" r="1" fill="#dedfd5" />
+<circle cx="928" cy="240" r="1" fill="#dedfd5" />
+<circle cx="928" cy="272" r="1" fill="#dedfd5" />
+<circle cx="928" cy="304" r="1" fill="#dedfd5" />
+<circle cx="928" cy="336" r="1" fill="#dedfd5" />
+<circle cx="928" cy="368" r="1" fill="#dedfd5" />
+<circle cx="960" cy="80" r="1" fill="#dedfd5" />
+<circle cx="960" cy="112" r="1" fill="#dedfd5" />
+<circle cx="960" cy="144" r="1" fill="#dedfd5" />
+<circle cx="960" cy="176" r="1" fill="#dedfd5" />
+<circle cx="960" cy="208" r="1" fill="#dedfd5" />
+<circle cx="960" cy="240" r="1" fill="#dedfd5" />
+<circle cx="960" cy="272" r="1" fill="#dedfd5" />
+<circle cx="960" cy="304" r="1" fill="#dedfd5" />
+<circle cx="960" cy="336" r="1" fill="#dedfd5" />
+<circle cx="960" cy="368" r="1" fill="#dedfd5" />
+<circle cx="992" cy="80" r="1" fill="#dedfd5" />
+<circle cx="992" cy="112" r="1" fill="#dedfd5" />
+<circle cx="992" cy="144" r="1" fill="#dedfd5" />
+<circle cx="992" cy="176" r="1" fill="#dedfd5" />
+<circle cx="992" cy="208" r="1" fill="#dedfd5" />
+<circle cx="992" cy="240" r="1" fill="#dedfd5" />
+<circle cx="992" cy="272" r="1" fill="#dedfd5" />
+<circle cx="992" cy="304" r="1" fill="#dedfd5" />
+<circle cx="992" cy="336" r="1" fill="#dedfd5" />
+<circle cx="992" cy="368" r="1" fill="#dedfd5" />
+<circle cx="1024" cy="80" r="1" fill="#dedfd5" />
+<circle cx="1024" cy="112" r="1" fill="#dedfd5" />
+<circle cx="1024" cy="144" r="1" fill="#dedfd5" />
+<circle cx="1024" cy="176" r="1" fill="#dedfd5" />
+<circle cx="1024" cy="208" r="1" fill="#dedfd5" />
+<circle cx="1024" cy="240" r="1" fill="#dedfd5" />
+<circle cx="1024" cy="272" r="1" fill="#dedfd5" />
+<circle cx="1024" cy="304" r="1" fill="#dedfd5" />
+<circle cx="1024" cy="336" r="1" fill="#dedfd5" />
+<circle cx="1024" cy="368" r="1" fill="#dedfd5" />
+<circle cx="1056" cy="80" r="1" fill="#dedfd5" />
+<circle cx="1056" cy="112" r="1" fill="#dedfd5" />
+<circle cx="1056" cy="144" r="1" fill="#dedfd5" />
+<circle cx="1056" cy="176" r="1" fill="#dedfd5" />
+<circle cx="1056" cy="208" r="1" fill="#dedfd5" />
+<circle cx="1056" cy="240" r="1" fill="#dedfd5" />
+<circle cx="1056" cy="272" r="1" fill="#dedfd5" />
+<circle cx="1056" cy="304" r="1" fill="#dedfd5" />
+<circle cx="1056" cy="336" r="1" fill="#dedfd5" />
+<circle cx="1056" cy="368" r="1" fill="#dedfd5" />
+<circle cx="1088" cy="80" r="1" fill="#dedfd5" />
+<circle cx="1088" cy="112" r="1" fill="#dedfd5" />
+<circle cx="1088" cy="144" r="1" fill="#dedfd5" />
+<circle cx="1088" cy="176" r="1" fill="#dedfd5" />
+<circle cx="1088" cy="208" r="1" fill="#dedfd5" />
+<circle cx="1088" cy="240" r="1" fill="#dedfd5" />
+<circle cx="1088" cy="272" r="1" fill="#dedfd5" />
+<circle cx="1088" cy="304" r="1" fill="#dedfd5" />
+<circle cx="1088" cy="336" r="1" fill="#dedfd5" />
+<circle cx="1088" cy="368" r="1" fill="#dedfd5" />
+<circle cx="1120" cy="80" r="1" fill="#dedfd5" />
+<circle cx="1120" cy="112" r="1" fill="#dedfd5" />
+<circle cx="1120" cy="144" r="1" fill="#dedfd5" />
+<circle cx="1120" cy="176" r="1" fill="#dedfd5" />
+<circle cx="1120" cy="208" r="1" fill="#dedfd5" />
+<circle cx="1120" cy="240" r="1" fill="#dedfd5" />
+<circle cx="1120" cy="272" r="1" fill="#dedfd5" />
+<circle cx="1120" cy="304" r="1" fill="#dedfd5" />
+<circle cx="1120" cy="336" r="1" fill="#dedfd5" />
+<circle cx="1120" cy="368" r="1" fill="#dedfd5" />
+<circle cx="1152" cy="80" r="1" fill="#dedfd5" />
+<circle cx="1152" cy="112" r="1" fill="#dedfd5" />
+<circle cx="1152" cy="144" r="1" fill="#dedfd5" />
+<circle cx="1152" cy="176" r="1" fill="#dedfd5" />
+<circle cx="1152" cy="208" r="1" fill="#dedfd5" />
+<circle cx="1152" cy="240" r="1" fill="#dedfd5" />
+<circle cx="1152" cy="272" r="1" fill="#dedfd5" />
+<circle cx="1152" cy="304" r="1" fill="#dedfd5" />
+<circle cx="1152" cy="336" r="1" fill="#dedfd5" />
+<circle cx="1152" cy="368" r="1" fill="#dedfd5" />
+<circle cx="1184" cy="80" r="1" fill="#dedfd5" />
+<circle cx="1184" cy="112" r="1" fill="#dedfd5" />
+<circle cx="1184" cy="144" r="1" fill="#dedfd5" />
+<circle cx="1184" cy="176" r="1" fill="#dedfd5" />
+<circle cx="1184" cy="208" r="1" fill="#dedfd5" />
+<circle cx="1184" cy="240" r="1" fill="#dedfd5" />
+<circle cx="1184" cy="272" r="1" fill="#dedfd5" />
+<circle cx="1184" cy="304" r="1" fill="#dedfd5" />
+<circle cx="1184" cy="336" r="1" fill="#dedfd5" />
+<circle cx="1184" cy="368" r="1" fill="#dedfd5" />
+<circle cx="1216" cy="80" r="1" fill="#dedfd5" />
+<circle cx="1216" cy="112" r="1" fill="#dedfd5" />
+<circle cx="1216" cy="144" r="1" fill="#dedfd5" />
+<circle cx="1216" cy="176" r="1" fill="#dedfd5" />
+<circle cx="1216" cy="208" r="1" fill="#dedfd5" />
+<circle cx="1216" cy="240" r="1" fill="#dedfd5" />
+<circle cx="1216" cy="272" r="1" fill="#dedfd5" />
+<circle cx="1216" cy="304" r="1" fill="#dedfd5" />
+<circle cx="1216" cy="336" r="1" fill="#dedfd5" />
+<circle cx="1216" cy="368" r="1" fill="#dedfd5" />
+<path d="M708 246 H1196" fill="none" stroke="#192522" stroke-width="2" />
+<rect x="724" y="146" width="138" height="122" rx="7" fill="#e1e4d8" />
+<rect x="718" y="139" width="138" height="122" rx="7" fill="#f5f3ed" stroke="#192522" stroke-width="1.5"/>
+<text x="736" y="167" font-size="14" fill="#355e46" font-family="monospace">01</text>
+<path d="M740 230 V208 H772 V230 H804 V208 H834" fill="none" stroke="#355e46" stroke-width="4" />
+<rect x="886" y="221" width="138" height="122" rx="7" fill="#e1e4d8" />
+<rect x="880" y="214" width="138" height="122" rx="7" fill="#d0ed78" stroke="#192522" stroke-width="1.5"/>
+<text x="898" y="242" font-size="14" fill="#355e46" font-family="monospace">02</text>
+<circle cx="949" cy="288" r="25" fill="none" stroke="#355e46" stroke-width="3"/>
+<path d="M949 272 V288 H964" fill="none" stroke="#355e46" stroke-width="3" />
+<rect x="1048" y="146" width="138" height="122" rx="7" fill="#e1e4d8" />
+<rect x="1042" y="139" width="138" height="122" rx="7" fill="#f5f3ed" stroke="#192522" stroke-width="1.5"/>
+<text x="1060" y="167" font-size="14" fill="#355e46" font-family="monospace">03</text>
+<circle cx="1079" cy="217" r="9" fill="#355e46" />
+<circle cx="1111" cy="217" r="9" fill="#355e46" />
+<circle cx="1143" cy="217" r="9" fill="#355e46" />
+<circle cx="708" cy="246" r="4" fill="#192522" />
+<path d="M1188 240 L1196 246 L1188 252" fill="none" stroke="#192522" stroke-width="2" />
+<text x="60" y="239" font-size="80" fill="#192522" font-weight="700" letter-spacing="-4">StoryBoard</text>
+<text x="64" y="288" font-size="23" fill="#69736c" >Give every action its moment.</text>
+<path d="M64 414 H1216" fill="none" stroke="#dedfd5" stroke-width="1" />
+<text x="64" y="450" font-size="12" fill="#355e46" letter-spacing="2">SEQUENCES &amp; EVENTS</text>
+<text x="1216" y="450" font-size="12" fill="#69736c" letter-spacing="2" text-anchor="end">C++ LIBRARY</text>
+</g>
+</svg>
