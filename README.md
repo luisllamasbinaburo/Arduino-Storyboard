@@ -20,14 +20,20 @@ Use an Arduino Uno and its built-in LED. No external wiring is needed. This is t
 ```cpp
 #include <StoryBoardLib.h>
 
+#ifdef LED_BUILTIN
+const int ledPin = LED_BUILTIN;
+#else
+const int ledPin = 2; // Generic ESP32: choose a suitable output for your board.
+#endif
+
 StoryBoard storyBoard(1);
 
 void setup() {
-  pinMode(LED_BUILTIN, OUTPUT);
-  digitalWrite(LED_BUILTIN, LOW);
+  pinMode(ledPin, OUTPUT);
+  digitalWrite(ledPin, LOW);
   storyBoard.AddAlternantContinuous(500,
-    []() { digitalWrite(LED_BUILTIN, HIGH); },
-    []() { digitalWrite(LED_BUILTIN, LOW); });
+    []() { digitalWrite(ledPin, HIGH); },
+    []() { digitalWrite(ledPin, LOW); });
 }
 
 void loop() { storyBoard.Update(); }
@@ -89,7 +95,7 @@ lib_deps = https://github.com/luisllamasbinaburo/Arduino-Storyboard.git
 | ESP32 | ESP32 Arduino core | CI compiles every example |
 | Other Arduino boards | Standard Arduino time functions | Intended portable; verify on your board |
 
-No third-party libraries are required. The Uno built-in LED and Serial Monitor are enough to try the examples. LED polarity can differ across boards.
+No third-party libraries are required. The Uno built-in LED and Serial Monitor are enough to try the examples. LED polarity can differ across boards. On cores without `LED_BUILTIN` (including generic ESP32), the LED examples use GPIO2 as a configurable fallback. Select a suitable output and attach an LED with a series resistor if your board has no built-in LED there.
 
 ## Tests and visualization
 
